@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 30px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #26324b;
+  background: #e9effc;
+}
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.levels,
+.main {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(40, 70, 140, 0.12);
+}
+
+.levels {
+  padding: 20px;
+}
+
+.levels h3 {
+  margin-top: 0;
+}
+
+.levels label {
+  display: block;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border: 2px solid #e3e8f5;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.levels label:hover,
+.levels label:has(input:checked) {
+  border-color: #4569e0;
+  background: #eef2ff;
+}
+
+input[type="radio"] {
+  accent-color: #4569e0;
+}
+
+.main {
+  flex: 1;
+  padding: 24px;
+  text-align: center;
+}
+
+.card {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #4569e0, #7b5bd6);
+  border-radius: 16px;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 18px 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+button {
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.nav button {
+  width: 46px;
+  height: 46px;
+  font-size: 22px;
+  color: #4569e0;
+  background: #eef2ff;
+}
+
+#answer,
+#check {
+  padding: 12px 18px;
+  font-size: 17px;
+}
+
+#answer {
+  width: 100%;
+  max-width: 320px;
+  border: 2px solid #d5ddf0;
+  border-radius: 12px;
+  outline: none;
+}
+
+#answer:focus {
+  border-color: #4569e0;
+}
+
+#check {
+  color: #fff;
+  background: #4569e0;
+}
+
+button:hover:enabled {
+  filter: brightness(0.92);
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#message {
+  min-height: 22px;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.stats div {
+  flex: 1;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+.stats span {
+  font-size: 30px;
+}
+
+.right {
+  color: #17804a;
+  background: #e4f7ec;
+}
+
+.wrong {
+  color: #c73544;
+  background: #fdeaec;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 14px;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .card {
+    height: 190px;
+    font-size: 32px;
+  }
+
+  #check {
+    margin-top: 10px;
+  }
+}

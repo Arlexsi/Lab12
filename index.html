@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вивчення англійської</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="levels">
+      <h3>Рівень складності</h3>
+      <label><input type="radio" name="level" value="easy" checked> Початковий</label>
+      <label><input type="radio" name="level" value="medium"> Середній</label>
+      <label><input type="radio" name="level" value="hard"> Високий</label>
+    </div>
+
+    <div class="main">
+      <div class="card" id="word"></div>
+
+      <div class="nav">
+        <button id="prev">←</button>
+        <span id="counter"></span>
+        <button id="next">→</button>
+      </div>
+
+      <input type="text" id="answer" placeholder="Введіть переклад">
+      <button id="check">Перевірити</button>
+      <p id="message"></p>
+
+      <h2>Статистика</h2>
+      <div class="stats">
+        <div class="right">Вірно<br><span id="right">0</span></div>
+        <div class="wrong">Невірно<br><span id="wrong">0</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
